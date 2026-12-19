@@ -1,7 +1,36 @@
+# Node.js / Next.js
 node_modules/
 .next/
-__pycache__/
-venv/
-.env
-*.db
+out/
+npm-debug.log*
 
+# Python virtual environments & bytecode
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Environment & secrets
+.env
+.env.*
+*.pem
+*.key
+
+# SQLite database & WAL files
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Runtime logs, PIDs & packet captures
+logs/
+*.log
+.project_pids
+*.pcap
+
+# OS & editor files
+.DS_Store
+Thumbs.db

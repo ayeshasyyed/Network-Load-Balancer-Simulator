@@ -1,6 +1,0 @@
-Backend Server 1:510587
-Backend Server 2:510592
-Backend Server 3:510596
-Load Balancer:510600
-Health Checker:510608
-Flask REST API:510612
